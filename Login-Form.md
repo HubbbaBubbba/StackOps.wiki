@@ -1,5 +1,5 @@
 <h2>login.html<h2>
-```diff
+```
 <!DOCTYPE html>
 <html lang="en" >
 <head>
