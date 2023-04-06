@@ -1,4 +1,4 @@
-Major in Computer Information Systems (Required)
+# Major in Computer Information Systems (Required)
 
 Computer Skills for Problem-Solving
 > CS 135
@@ -29,7 +29,7 @@ Software Architecture
 Projects in Information Systems
 > CIS 486
 
-CIS Electives
+## CIS Electives
 
 Introduction to Information Security
 > ITE 249
