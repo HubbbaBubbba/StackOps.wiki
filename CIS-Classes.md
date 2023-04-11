@@ -6,6 +6,8 @@ Computer Skills for Problem-Solving
 Introduction to Object-Oriented Programming
 > CIS 225
 
+Information Systems in Organizations
+> CIS 236
 
 Advanced Object-Oriented Programming
 > CIS 315
@@ -54,6 +56,7 @@ CIS Internship
 
 Capstone HCI/UX Project
 > CIS 489
+
 
 
 
