@@ -12,6 +12,7 @@
 * Basically, talk about or give a tutorial on **git branch development** for our presentation. 
     * An example could be switching between our `iss7`, `documents`, and `main` branches
     * This is done with `git switch` or `git checkout`.
+* How we navigated `insertOne()` and `insertMany()` functions.
 ### For our demo:
 There should be more description in the cards such as: 
 - tools
@@ -19,5 +20,9 @@ There should be more description in the cards such as:
 - syllabi
 - assignments, etc.
 
+### To Do
+* Make an issue with BC to help get our external script working.
+
+He loves it! 😊
 
 
