@@ -1,9 +1,9 @@
-Welcome to the StackOps wiki!
-
-
 # CIS Classes Database Project
-## Introduction
-The CIS Classes Database Project is a web development project aimed at creating a platform where students can share their experiences about the CIS classes they have taken. The platform will offer a database of CIS courses, and students will have an opportunity to provide feedback on the courses they have already taken.
+## Introduction 
+* We are Stack Ops:exclamation:
+* Lauren Malone, Omonegho Ugheoke, and Ethan Hubbard
+* Our product is CourseInsider
+## What is all of this about?
 ________________________________________
 ## Features
 **User Authentication:** Users will need to be able to create accounts (?) and log in to access the CIS classes database and add comments about the classes they have taken.
