@@ -3,7 +3,7 @@
 * We are Stack Ops:exclamation:
 * Lauren Malone, Omonegho Ugheoke, and Ethan Hubbard
 * Our product is CourseInsider
-## What is all of this about?
+## What is this product all about:grey_question:
 ________________________________________
 ## Features
 **User Authentication:** Users will need to be able to create accounts (?) and log in to access the CIS classes database and add comments about the classes they have taken.
