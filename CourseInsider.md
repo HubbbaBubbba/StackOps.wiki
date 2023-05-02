@@ -11,3 +11,8 @@ ________________________________________
 * Search Classes
 * Search for Languages
 * Search for descriptors. 
+### Allowing Administrators to Add/Drop Courses:
+* Using a log-in system
+* Add a course name, number, and description
+* Not limited to languages
+________________________________________
