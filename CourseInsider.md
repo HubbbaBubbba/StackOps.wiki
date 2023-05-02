@@ -30,8 +30,8 @@ ________________________________________
 
 **I want** to select a class :mag:
 
-**So that** I can learn more about them :book: 
-* [CourseInsider](https://cisdatabase.onrender.com/)
+**So that** I can learn more about them :book:
+[CourseInsider](https://cisdatabase.onrender.com/)
 ________________________________________
 ## The Building Blocks :heavy_check_mark:  :heavy_plus_sign: :negative_squared_cross_mark: :arrow_right: :white_check_mark:
 ### Filter Function
