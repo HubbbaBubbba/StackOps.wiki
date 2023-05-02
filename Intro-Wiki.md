@@ -7,3 +7,7 @@ ________________________________________
 ## What is this product all about:grey_question:
 ________________________________________
 
+### Allowing users to find their courses through a filtering system:
+* Search Classes
+* Search for Languages
+* Search for descriptors. 
