@@ -1,4 +1,4 @@
-## Introduction 
+## Let's Begin :blue_book:
 * We are Stack Ops:exclamation:
 * Lauren Malone, Omonegho Ugheoke, and Ethan Hubbard
 * Our product is CourseInsider <br><br>
@@ -16,3 +16,6 @@ ________________________________________
 * Add a course name, number, and description
 * Not limited to languages
 ________________________________________
+## It's Demo Time :construction:
+* [CourseInsider](https://cisdatabase.onrender.com/)
+
