@@ -23,9 +23,9 @@ ________________________________________
 ### Filter Function
 * [Filter Code](https://github.com/HubbbaBubbba/StackOps/blob/92f93e3d5840c02c235a1c0aaa9f248a2008cd09/views/search.ejs#L44-L62)
 ### 3 variables saved into one document
-* [Document Code](https://github.com/HubbbaBubbba/StackOps/wiki/The-Process)
+* [Document Code](https://github.com/HubbbaBubbba/StackOps/blob/92f93e3d5840c02c235a1c0aaa9f248a2008cd09/app.js#L106-L135)
 ### Log-in Page
-* [Log-in Code](https://github.com/HubbbaBubbba/StackOps/wiki/The-Process)
+* [Log-in Code](https://github.com/HubbbaBubbba/StackOps/blob/92f93e3d5840c02c235a1c0aaa9f248a2008cd09/app.js#L48-L68)
 ________________________________________
 ## The Process :fireworks: :runner: :walking:
 * [Original Design](https://github.com/HubbbaBubbba/StackOps/wiki/The-Process)
