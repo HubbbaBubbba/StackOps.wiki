@@ -21,7 +21,7 @@ ________________________________________
 ________________________________________
 ## The Building Blocks :heavy_check_mark:  :heavy_plus_sign: :negative_squared_cross_mark: :arrow_right: :white_check_mark:
 ### Filter Function
-* [Filter Code](https://github.com/HubbbaBubbba/StackOps/wiki/The-Process)
+* [Filter Code](https://github.com/HubbbaBubbba/StackOps/blob/92f93e3d5840c02c235a1c0aaa9f248a2008cd09/views/search.ejs#L44-L62)
 ### 3 variables saved into one document
 * [Document Code](https://github.com/HubbbaBubbba/StackOps/wiki/The-Process)
 ### Log-in Page
