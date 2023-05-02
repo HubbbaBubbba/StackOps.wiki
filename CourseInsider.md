@@ -30,7 +30,13 @@ ________________________________________
 
 **I want** to select a class :mag:
 
-**So that** I can learn more about them :book: <br><br>
+**So that** I can learn more about them :book: 
+**As a** student :woman_technologist:
+
+**I want** to find classes that have python :mag:
+
+**So that** I can take them :memo:  
+<br><br>
 [CourseInsider](https://cisdatabase.onrender.com/)
 ________________________________________
 ## The Building Blocks :heavy_check_mark:  :heavy_plus_sign: :negative_squared_cross_mark: :arrow_right: :white_check_mark:
