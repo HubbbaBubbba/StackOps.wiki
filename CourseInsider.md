@@ -31,11 +31,12 @@ ________________________________________
 **I want** to select a class :mag:
 
 **So that** I can learn more about them :book: <br><br>
-**As a** student :woman_technologist:
 
-**I want** to find classes that have python :mag:
+**As a** UNA Computing Community Member :woman_technologist:
 
-**So that** I can take them :memo:  
+**I want** to add course name, languages, and descriptions of CIS courses :mag:
+
+**So that** I can advise students or decide on my classes :memo:  
 <br><br>
 [CourseInsider](https://cisdatabase.onrender.com/)
 ________________________________________
