@@ -30,7 +30,7 @@ ________________________________________
 
 **I want** to select a class :mag:
 
-**So that** I can learn more about them :book: <br>
+**So that** I can learn more about them :book: <br><br>
 **As a** student :woman_technologist:
 
 **I want** to find classes that have python :mag:
