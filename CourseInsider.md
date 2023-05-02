@@ -34,7 +34,7 @@ ________________________________________
 
 **As a** UNA Computing Community Member :woman_technologist:
 
-**I want** to add course name, languages, and descriptions of CIS courses :mag:
+**I want** to add course names, languages, and descriptions of CIS courses :mag:
 
 **So that** I can advise students or decide on my classes :memo:  
 <br><br>
