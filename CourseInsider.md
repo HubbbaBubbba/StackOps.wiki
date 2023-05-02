@@ -20,4 +20,9 @@ ________________________________________
 * [CourseInsider](https://cisdatabase.onrender.com/)
 ________________________________________
 ## The Building Blocks :heavy_check_mark:  :heavy_plus_sign: :negative_squared_cross_mark: :arrow_right: :white_check_mark:
-
+### Filter Function
+### 3 variables saved into one document
+### Log-in Page
+________________________________________
+## The Process
+* [Original Design](https://github.com/HubbbaBubbba/StackOps/wiki/The-Process)
