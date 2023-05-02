@@ -18,7 +18,6 @@ ________________________________________
 ________________________________________
 ## It's Demo Time :construction:
 * [CourseInsider](https://cisdatabase.onrender.com/)
-<br>
 ________________________________________
 ## The Building Blocks :heavy_check_mark:  :heavy_plus_sign: :negative_squared_cross_mark: :arrow_right: :white_check_mark:
 
