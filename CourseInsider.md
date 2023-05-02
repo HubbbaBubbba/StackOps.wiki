@@ -17,6 +17,20 @@ ________________________________________
 * Not limited to languages
 ________________________________________
 ## It's Demo Time :construction:
+### User Story :raising_hand: :book:
+
+**As a** student :woman_technologist:
+
+**I want** to find classes that have python :mag:
+
+**So that** I can take them :memo:  
+<br />
+
+**As a** student :technologist:
+
+**I want** to select a class :mag:
+
+**So that** I can learn more about them :book: 
 * [CourseInsider](https://cisdatabase.onrender.com/)
 ________________________________________
 ## The Building Blocks :heavy_check_mark:  :heavy_plus_sign: :negative_squared_cross_mark: :arrow_right: :white_check_mark:
