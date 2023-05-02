@@ -24,5 +24,8 @@ ________________________________________
 ### 3 variables saved into one document
 ### Log-in Page
 ________________________________________
-## The Process
+## The Process :fireworks:                :runner:                    :runner:                              :walking:
 * [Original Design](https://github.com/HubbbaBubbba/StackOps/wiki/The-Process)
+*
+________________________________________
+
