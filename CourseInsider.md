@@ -29,7 +29,7 @@ ________________________________________
 ________________________________________
 ## The Process :fireworks: :runner: :walking:
 * [Original Design](https://github.com/HubbbaBubbba/StackOps/wiki/The-Process)
-*
+* [Closed Issue](https://github.com/HubbbaBubbba/StackOps/issues/3)
 ________________________________________
 ## The :heavy_plus_sign:
 * [Workflows](https://github.com/HubbbaBubbba/StackOps/blob/92f93e3d5840c02c235a1c0aaa9f248a2008cd09/workflows/learn-github-actions.yml#L10-L23)
