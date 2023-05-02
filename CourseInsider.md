@@ -1,4 +1,3 @@
-#CourseInsider
 ## Introduction 
 * We are Stack Ops:exclamation:
 * Lauren Malone, Omonegho Ugheoke, and Ethan Hubbard
